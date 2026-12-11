@@ -1,0 +1,11 @@
+{
+ "$schema": "https://docs.page/schema.json",
+ "name": "Guías de datos de vivienda: Bolivia (364 estudios de Aptología)",
+ "description": "364 estudios abiertos de vivienda en Bolivia (Aptología, CC BY 4.0)",
+ "social": {
+  "github": "elbroker/aptologia-guias-bolivia-ca51c"
+ },
+ "seo": {
+  "noindex": false
+ }
+}
